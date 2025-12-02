@@ -1,0 +1,23 @@
+{
+  "name": "crud-eventemitter",
+  "version": "1.0.0",
+  "description": "Application CRUD démontrant l'importance des EventEmitter dans Node.js",
+  "main": "app.js",
+  "type": "module",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node app.js"
+  },
+  "keywords": [
+    "nodejs",
+    "eventemitter",
+    "crud",
+    "sqlite",
+    "events"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "sqlite3": "^5.1.7"
+  }
+}
